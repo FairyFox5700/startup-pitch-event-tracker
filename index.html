@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>European Startup Pitch & Founder Event Tracker 2027</title>
+<meta name="description" content="A verified tracker of European startup pitch competitions, women-founder opportunities, AI and deep-tech accelerators for 2027.">
+<style>
+:root{
+  --navy:#0a1730;--navy2:#132548;--ink:#17243a;--muted:#66738a;--paper:#f5f2ea;--card:#fff;
+  --line:#dce1e8;--blue:#2764c4;--blue-soft:#e8f0fd;--green:#147d64;--green-soft:#def3eb;
+  --amber:#b86d08;--amber-soft:#fff0d6;--rose:#a33b62;--rose-soft:#f9e3eb;--shadow:0 12px 30px rgba(10,23,48,.09);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue)}button,input,select,textarea{font:inherit}.wrap{max-width:1320px;margin:auto;padding:0 22px}
+.hero{background:radial-gradient(circle at 85% 15%,rgba(75,153,255,.28),transparent 30%),linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:42px 0 64px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;color:#9fc4ff;font-size:.75rem;font-weight:800}.hero h1{font:700 clamp(2rem,5vw,3.8rem)/1.02 Georgia,serif;max-width:850px;margin:.25em 0}.hero p{max-width:780px;color:#d9e4f6;font-size:1.04rem}.source-link{display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;border:1px solid #6f8db8;border-radius:999px;padding:8px 13px;margin-top:8px}.source-link:hover{background:#ffffff14}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:-30px;position:relative}.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 16px;box-shadow:var(--shadow)}.stat b{display:block;color:var(--blue);font:700 1.8rem Georgia,serif}.stat span{font-size:.77rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.notice{margin:18px 0;background:var(--amber-soft);border:1px solid #e8bd78;border-radius:12px;padding:11px 14px;color:#6b490d;font-size:.94rem}.notice b{color:#7d4d00}
+.controls{position:sticky;top:8px;z-index:10;background:#ffffffee;backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px}.filters{display:grid;grid-template-columns:2fr repeat(5,1fr);gap:9px}.field label{display:block;color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin-bottom:4px}.field input,.field select{width:100%;height:42px;border:1px solid #cbd3df;background:#fff;color:var(--ink);border-radius:10px;padding:8px 10px}.field input:focus,.field select:focus,button:focus-visible,a:focus-visible,textarea:focus{outline:3px solid #78a8f4;outline-offset:1px}.actions{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.result-count{font-weight:700}.buttons{display:flex;flex-wrap:wrap;gap:8px}.btn{border:1px solid #c9d2df;background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;cursor:pointer}.btn:hover{border-color:var(--blue)}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn[aria-pressed="true"]{background:var(--amber-soft);border-color:#d79b42}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 42px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 5px 16px rgba(10,23,48,.06);display:flex;flex-direction:column;gap:11px;border-top:5px solid var(--blue)}.card[data-reach="High"]{border-top-color:var(--green)}.card[data-status="Watchlist"]{border-top-color:var(--amber)}.head{display:flex;align-items:flex-start;gap:12px}.head-main{min-width:0}.head h2{margin:0;font:700 1.25rem/1.2 Georgia,serif}.org{color:var(--muted);margin-top:3px}.save{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer;color:#8a94a5}.save[aria-pressed="true"]{color:#bf7500;background:var(--amber-soft);border-color:#daa249}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{padding:3px 9px;border-radius:999px;font-size:.72rem;font-weight:750;background:var(--blue-soft);color:#245295}.chip.open{background:var(--green-soft);color:#09634f}.chip.watch{background:var(--amber-soft);color:#875000}.chip.high{background:#dff5e7;color:#14613b}.chip.stretch{background:var(--rose-soft);color:#852b4e}.deadline{display:flex;justify-content:space-between;gap:12px;background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.deadline strong{display:block}.deadline small{color:var(--muted)}.countdown{font-weight:800;color:var(--green);text-align:right}.countdown.soon{color:var(--rose)}.countdown.watch{color:var(--amber)}
+.summary{color:#35445d}.summary b{color:var(--ink)}details{border-top:1px dashed var(--line);padding-top:8px}summary{cursor:pointer;color:var(--blue);font-weight:750;display:flex;justify-content:space-between;align-items:center;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.25rem;color:var(--muted)}details[open] summary::after{content:"−"}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.detail-box{background:#f8fafc;border-radius:10px;padding:9px 10px;font-size:.88rem}.detail-box b{display:block;margin-bottom:2px}.verify{font-size:.82rem;color:var(--muted);margin:7px 0 0}.links{display:flex;flex-wrap:wrap;gap:8px}.link-btn{display:inline-flex;text-decoration:none;border-radius:999px;padding:8px 12px;font-weight:750;background:var(--blue);color:#fff}.link-btn.secondary{background:#fff;color:var(--blue);border:1px solid #aac2e8}.progress{display:grid;grid-template-columns:190px 1fr;gap:9px;border-top:1px solid var(--line);padding-top:11px}.progress select,.progress textarea{width:100%;border:1px solid #cbd3df;border-radius:9px;background:#fff;color:var(--ink);padding:8px}.progress textarea{min-height:42px;resize:vertical}.progress label{display:block;font-size:.69rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:800;margin-bottom:3px}.empty{grid-column:1/-1;text-align:center;padding:56px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0 38px;color:var(--muted);font-size:.86rem}
+@media(max-width:1050px){.filters{grid-template-columns:repeat(3,1fr)}.field.search{grid-column:1/-1}.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.wrap{padding:0 14px}.hero{padding:30px 0 52px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.controls{position:static}.filters{grid-template-columns:1fr 1fr}.field.search{grid-column:1/-1}.progress{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.buttons{width:100%}.buttons .btn{flex:1}.deadline{flex-direction:column}.countdown{text-align:left}}
+@media(max-width:430px){.filters{grid-template-columns:1fr}.field.search{grid-column:auto}.stats{grid-template-columns:1fr 1fr}.stat{padding:12px}.hero h1{font-size:2rem}}
+@media print{.controls,.save,.progress,.buttons{display:none}.grid{grid-template-columns:1fr}.card{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">2027 · Europe · Startup opportunities</div>
+  <h1>Pitch competitions & founder events</h1>
+  <p>A practical tracker for European startup pitches, women-founder awards, AI and deep-tech competitions, accelerators and investor events. Save opportunities, record applications and keep deadline notes in your browser.</p>
+  <a class="source-link" href="https://lnkd.in/p/eDATec7f" target="_blank" rel="noopener">↗ LinkedIn post that started this tracker</a>
+</div></header>
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Tracker summary"></section>
+  <p class="notice"><b>Check before applying:</b> “Verified” means an official organizer page was found. Dates, fees and eligibility can change; uncertain fields are called out on each card. Reviewed 16&nbsp;December&nbsp;2026.</p>
+  <section class="controls" aria-label="Search and filters">
+    <div class="filters">
+      <div class="field search"><label for="search">Search</label><input id="search" type="search" placeholder="AI, Dublin, women founders, investor…"></div>
+      <div class="field"><label for="statusFilter">Availability</label><select id="statusFilter"><option value="">All</option></select></div>
+      <div class="field"><label for="categoryFilter">Type</label><select id="categoryFilter"><option value="">All</option></select></div>
+      <div class="field"><label for="themeFilter">Theme</label><select id="themeFilter"><option value="">All</option></select></div>
+      <div class="field"><label for="reachFilter">Reachability</label><select id="reachFilter"><option value="">All</option></select></div>
+      <div class="field"><label for="sort">Sort</label><select id="sort"><option value="deadline">Nearest deadline</option><option value="event">Event date</option><option value="reachability">Reachability</option><option value="name">Name</option></select></div>
+    </div>
+    <div class="actions"><div class="result-count" id="resultCount" aria-live="polite"></div><div class="buttons">
+      <button class="btn" id="savedOnly" type="button" aria-pressed="false">★ Saved only</button>
+      <button class="btn" id="reset" type="button">Reset</button>
+      <button class="btn primary" id="exportCsv" type="button">Export CSV</button>
+    </div></div>
+  </section>
+  <section class="grid" id="cards" aria-label="Startup opportunities"></section>
+</main>
+<footer><div class="wrap">Offline-capable static tracker. Saved items, application status and notes stay in this browser through localStorage. No analytics or external scripts.</div></footer>
+<script src="events.js"></script>
+<script src="tracker-core.js"></script>
+<script>
+(function(){
+  'use strict';
+  const DATA = window.PITCH_EVENTS;
+  const CORE = window.PitchTrackerCore;
+  const KEY = 'startup-pitch-tracker-progress-v1';
+  let progress = {};
+  try { progress = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { progress = {}; }
+  const state = {q:'',status:'',category:'',theme:'',reachability:'',sort:'deadline',savedOnly:false};
+  const $ = id => document.getElementById(id);
+  const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safe = url => /^https:\/\//i.test(url || '') ? url : '#';
+  const today = () => new Date().toISOString().slice(0,10);
+  const unique = values => [...new Set(values)].sort((a,b) => a.localeCompare(b));
+
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(progress)); } catch(e){} }
+  function record(id){ return progress[id] || {saved:false,stage:'To review',notes:''}; }
+  function update(id, patch){ progress[id] = Object.assign(record(id), patch); save(); }
+  function fill(id, values){ const el=$(id); values.forEach(v => { const o=document.createElement('option'); o.value=v;o.textContent=v;el.appendChild(o); }); }
+  fill('statusFilter', unique(DATA.map(x=>x.status)));
+  fill('categoryFilter', unique(DATA.map(x=>x.category)));
+  fill('themeFilter', unique(DATA.flatMap(x=>x.theme)));
+  fill('reachFilter', ['High','Medium','Stretch','Watch']);
+
+  function formatDate(value){ if(!value) return 'Not announced'; return new Intl.DateTimeFormat('en-IE',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z')); }
+  function filtered(){
+    let list=CORE.filterEvents(DATA,state);
+    if(state.savedOnly) list=list.filter(x=>record(x.id).saved);
+    return CORE.sortEvents(list,state.sort);
+  }
+  function countdownClass(event){ const d=CORE.daysUntil(event.deadline,today()); if(event.status==='Watchlist'||d===null) return 'watch'; return d<=14?'soon':''; }
+  function stageOptions(current){ return ['To review','Interested','Preparing','Applied','Attending','Not eligible','Passed'].map(v=>`<option${v===current?' selected':''}>${esc(v)}</option>`).join(''); }
+  function card(event){
+    const p=record(event.id), label=CORE.deadlineLabel(event,today()), themes=event.theme.map(t=>`<span class="chip">${esc(t)}</span>`).join('');
+    const deadlineNote=event.deadline_note?`<small>${esc(event.deadline_note)}</small>`:'';
+    const linkedin=event.linkedin_url?`<a class="link-btn secondary" href="${esc(safe(event.linkedin_url))}" target="_blank" rel="noopener">LinkedIn source</a>`:'';
+    const separateApply=event.apply_url&&event.apply_url!==event.official_url?`<a class="link-btn" href="${esc(safe(event.apply_url))}" target="_blank" rel="noopener">Apply</a>`:'';
+    return `<article class="card" data-id="${esc(event.id)}" data-reach="${esc(event.reachability)}" data-status="${esc(event.status)}">
+      <div class="head"><div class="head-main"><h2>${esc(event.name)}</h2><div class="org">${esc(event.organizer)} · ${esc(event.location)}</div></div><button class="save" type="button" data-save="${esc(event.id)}" aria-pressed="${p.saved}" title="${p.saved?'Remove from saved':'Save opportunity'}">${p.saved?'★':'☆'}</button></div>
+      <div class="chips"><span class="chip ${event.status==='Open'?'open':'watch'}">${esc(event.status)}</span><span class="chip ${event.reachability==='High'?'high':event.reachability==='Stretch'?'stretch':''}">${esc(event.reachability)} reach</span><span class="chip">${esc(event.category)}</span>${themes}</div>
+      <div class="deadline"><div><small>Application deadline</small><strong>${esc(formatDate(event.deadline))}</strong>${deadlineNote}</div><div class="countdown ${countdownClass(event)}">${esc(label)}</div></div>
+      <div class="summary"><b>Why consider it:</b> ${esc(event.why)}</div>
+      <details><summary>Eligibility, cost and evidence</summary><div class="detail-grid"><div class="detail-box"><b>Eligibility</b>${esc(event.eligibility)}</div><div class="detail-box"><b>Cost</b>${esc(event.cost)}</div><div class="detail-box"><b>Event</b>${esc(formatDate(event.event_start))}${event.event_end&&event.event_end!==event.event_start?' – '+esc(formatDate(event.event_end)):''}</div><div class="detail-box"><b>Benefit</b>${esc(event.benefit)}</div></div><p class="verify"><b>Verification:</b> ${esc(event.verification)} Reviewed ${esc(event.reviewed)}.</p></details>
+      <div class="links"><a class="link-btn secondary" href="${esc(safe(event.official_url))}" target="_blank" rel="noopener">Official source</a>${separateApply}${linkedin}</div>
+      <div class="progress"><div><label for="stage-${esc(event.id)}">Your status</label><select id="stage-${esc(event.id)}" data-stage="${esc(event.id)}">${stageOptions(p.stage)}</select></div><div><label for="notes-${esc(event.id)}">Your notes</label><textarea id="notes-${esc(event.id)}" data-notes="${esc(event.id)}" placeholder="Contact, application idea, follow-up…">${esc(p.notes)}</textarea></div></div>
+    </article>`;
+  }
+  function renderStats(list){ const s=CORE.summary(list,Object.fromEntries(Object.entries(progress).map(([k,v])=>[k,!!v.saved]))); const items=[['Visible',s.total],['Open',s.open],['Watchlist',s.watchlist],['High reach',s.high],['Saved',s.saved]]; $('stats').innerHTML=items.map(x=>`<div class="stat"><b>${x[1]}</b><span>${x[0]}</span></div>`).join(''); }
+  function render(){ const list=filtered(); $('cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty"><h2>No matches</h2><p>Clear a filter or try a broader search.</p></div>'; $('resultCount').textContent=`Showing ${list.length} of ${DATA.length} opportunities`; renderStats(list); }
+
+  $('cards').addEventListener('click',e=>{ const b=e.target.closest('[data-save]'); if(!b)return; const id=b.dataset.save; update(id,{saved:!record(id).saved}); render(); });
+  $('cards').addEventListener('change',e=>{ if(e.target.dataset.stage) update(e.target.dataset.stage,{stage:e.target.value}); });
+  $('cards').addEventListener('input',e=>{ if(e.target.dataset.notes) update(e.target.dataset.notes,{notes:e.target.value}); });
+  let timer; $('search').addEventListener('input',e=>{ clearTimeout(timer); timer=setTimeout(()=>{state.q=e.target.value;render();},80); });
+  [['statusFilter','status'],['categoryFilter','category'],['themeFilter','theme'],['reachFilter','reachability'],['sort','sort']].forEach(([id,key])=>$(id).addEventListener('change',e=>{state[key]=e.target.value;render();}));
+  $('savedOnly').addEventListener('click',function(){state.savedOnly=!state.savedOnly;this.setAttribute('aria-pressed',state.savedOnly);render();});
+  $('reset').addEventListener('click',()=>{Object.assign(state,{q:'',status:'',category:'',theme:'',reachability:'',sort:'deadline',savedOnly:false});$('search').value='';['statusFilter','categoryFilter','themeFilter','reachFilter'].forEach(id=>$(id).value='');$('sort').value='deadline';$('savedOnly').setAttribute('aria-pressed','false');render();});
+  $('exportCsv').addEventListener('click',()=>{ const cols=['name','organizer','category','status','reachability','location','event_start','deadline','eligibility','cost','benefit','official_url','your_status','your_notes']; const cell=v=>{v=String(v==null?'':v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}; const rows=filtered().map(e=>{const p=record(e.id);const x=Object.assign({},e,{your_status:p.stage,your_notes:p.notes});return cols.map(c=>cell(x[c])).join(',');}); const blob=new Blob(['\uFEFF'+[cols.join(','),...rows].join('\r\n')],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='startup-pitch-events-2027.csv';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},400);});
+  window.addEventListener('storage',e=>{if(e.key===KEY){try{progress=JSON.parse(e.newValue||'{}')||{};}catch(x){progress={};}render();}});
+  render();
+})();
+</script>
+</body>
+</html>
