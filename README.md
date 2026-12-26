@@ -1,10 +1,10 @@
-# European Startup Pitch & Founder Event Tracker 2027
+# 2027 Applications, Programmes & Speaking Opportunity Tracker
 
-Interactive static tracker for European startup pitch competitions, women-founder awards, AI/deep-tech accelerators and investor events.
+Interactive static tracker for European speaker CFPs, founder programmes, leadership fellowships, professional recognition, startup competitions and investor events.
 
 ## Features
 
-- 24 researched opportunities: 19 open and 5 watchlist entries
+- 49 researched opportunities: 32 open and 17 watchlist entries
 - Search and filters for availability, type, theme and reachability
 - Deadline and event-date sorting
 - Saved opportunities, application stages and private browser notes
@@ -31,4 +31,4 @@ The tests validate catalog quality, deadline state, filtering, sorting, summary 
 
 ## Data warning
 
-Reviewed 16 December 2026. Organizer details can change. Every card includes a verification note and official source; reconfirm eligibility, costs and deadlines before applying.
+Expanded and reviewed 26 December 2026. Organizer details can change. Every card includes a verification note and official source; reconfirm eligibility, costs and deadlines before applying.
