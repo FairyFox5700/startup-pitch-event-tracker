@@ -10,7 +10,12 @@ Interactive static tracker for European startup pitch competitions, women-founde
 - Saved opportunities, application stages and private browser notes
 - CSV export of the current view
 - Official source and direct application links
+- Daily automated deadline report in a single GitHub issue
 - Responsive, dependency-free HTML
+
+## Deadline automation
+
+The `Track application deadlines` workflow runs every day at 07:17 UTC and can also be started manually. It runs the test suite, classifies open opportunities as overdue, due within 30 days or missing a deadline, and creates or updates the `Automated deadline tracker` issue. It does not change event data automatically; expired entries remain visible for manual verification against their official sources.
 
 ## Run locally
 
